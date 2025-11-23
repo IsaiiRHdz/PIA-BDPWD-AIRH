@@ -1,0 +1,36 @@
+<html>
+<head>
+    <title>Formulario Insertar Cliente</title>
+    <link rel="stylesheet" type="text/css" href="CSS.css">
+    <meta charset="utf-8"/>
+    <style type="text/css"></style>
+</head>
+<body>
+<center>
+    <h1>Insertar Cliente</h1>
+    <form action="inserta_clientes.php" method="post">
+        <table border='1' solid blue>
+            <tr>
+                <td>ID Cliente:</td>
+                <td><input type="number" name="id_cliente" required></td>
+            </tr>
+            <tr>
+                <td>Nombre:</td>
+                <td><input type="text" name="nombre" maxlength="30" required></td>
+            </tr>
+            <tr>
+                <td>Teléfono:</td>
+                <td><input type="text" name="telefono" maxlength="10" required></td>
+            </tr>
+            <tr>
+                <td>Dirección:</td>
+                <td><input type="text" name="direccion" maxlength="70" required></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Grabar"/></td>
+            </tr>
+        </table>
+    </form>
+</center>
+</body>
+</html>
